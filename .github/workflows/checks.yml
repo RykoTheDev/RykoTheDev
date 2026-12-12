@@ -1,0 +1,47 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/**"
+
+permissions:
+  contents: read
+
+jobs:
+  workflows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker://rhysd/actionlint:1.7.12
+        with:
+          args: -color
+
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Rebuild from the committed snapshot and compare
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          cp README.md "$RUNNER_TEMP/README.md"
+          node scripts/profile/build.mjs --from assets/data.json --out "$RUNNER_TEMP/out" --readme "$RUNNER_TEMP/README.md"
+          diff -q "$RUNNER_TEMP/README.md" README.md
+          for f in "$RUNNER_TEMP"/out/*.svg; do diff -q "$f" "assets/$(basename "$f")"; done
+
+      - name: Every SVG is well-formed XML
+        run: |
+          command -v xmllint > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq libxml2-utils; }
+          xmllint --noout assets/*.svg
+
+      - name: README links point at real files
+        run: node scripts/profile/check-links.mjs README.md

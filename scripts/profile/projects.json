@@ -1,0 +1,8 @@
+[
+  { "repo": "Rykode/Golem", "blurb": "Desktop hub for Godot projects: versions, templates and Git in one app. Formerly GodotHub.", "stack": "Flutter, Dart" },
+  { "repo": "Rykode/Lumi", "blurb": "A Dynamic Island for Windows, built on Win32 and DirectComposition.", "stack": "Rust" },
+  { "repo": "Rykode/OnyxSteamworks", "blurb": "Native GUI and CLI for shipping game builds to Steam without hand-editing VDF files.", "stack": "Rust, egui" },
+  { "repo": "RykoTheDev/Quill-IDE", "blurb": "Script editor plugin for Godot 4.4+: top tabs, outline panel, better navigation.", "stack": "GDScript" },
+  { "repo": "RykoTheDev/PlayerConnect", "blurb": "Drop-in bug and feedback reporting for Godot games.", "stack": "GDScript" },
+  { "repo": "Rykode/Lodestone", "blurb": "A private, offline place on your phone for links, pictures, files and notes.", "stack": "Kotlin, Compose" }
+]

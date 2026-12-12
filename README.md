@@ -1,9 +1,8 @@
-<a href="https://rykothedev.github.io/RykoTheDev/">
-  <img alt="Ryko (Rayyan Aziz): game dev, web dev, software dev, UI design, 3D modeling. Click for the interactive version." src="./assets/cover.svg" width="100%">
+<a href="https://ryko.is-a.dev/">
+  <img alt="Ryko (Rayyan Aziz): game dev, web dev, software dev, UI design, 3D modeling. Click for my portfolio." src="./assets/cover.svg" width="100%">
 </a>
 
 <p align="center">
-  <a href="https://rykothedev.github.io/RykoTheDev/">interactive version</a> ·
   <a href="https://ryko.is-a.dev/">ryko.is-a.dev</a> ·
   <a href="https://github.com/Rykode">Rykode</a> ·
   <a href="https://www.instagram.com/ryko.dev">Instagram</a> ·
@@ -13,7 +12,7 @@
 Self-taught, writing code for about eight years. Mostly games, and the tools around them: project launchers, editor plugins, Steam build pipelines. I run Silver Demon Studios, take freelance work, model in Blender and design my own UI in Figma.
 
 <!-- stats:start -->
-**1,131** stars and **51** forks across **12** public repos · **2,013** contributions in the last year · **50** day longest streak
+**1,131** stars and **51** forks across **12** public repos · **2,018** contributions in the last year · **50** day longest streak
 <!-- stats:end -->
 
 ### Things I've built
@@ -56,7 +55,7 @@ Godot (GDScript, C#) · Flutter and Dart · Rust · Kotlin and Jetpack Compose �
 
 ### How this page works
 
-Nothing here is a third-party widget. A small Node script with no dependencies ([scripts/profile](scripts/profile)) asks the GitHub GraphQL API for my repos, releases and contribution calendar, draws the contribution calendar and language bar as flat SVGs (light and dark versions), and rewrites the marked sections of this file. The header is my original cover with the checklist ticking itself; [the interactive version](https://rykothedev.github.io/RykoTheDev/) tilts with your cursor. [profile.yml](.github/workflows/profile.yml) runs it every day and commits only when something changed. [checks.yml](.github/workflows/checks.yml) lints the workflows and checks that the committed SVGs and README match what the script produces. The raw numbers are in [assets/data.json](assets/data.json).
+Nothing here is a third-party widget. A small Node script with no dependencies ([scripts/profile](scripts/profile)) asks the GitHub GraphQL API for my repos, releases and contribution calendar, draws the contribution calendar and language bar as flat SVGs (light and dark versions), and rewrites the marked sections of this file. The header is my original cover with the checklist ticking itself; clicking it opens my [portfolio](https://ryko.is-a.dev/). [profile.yml](.github/workflows/profile.yml) runs it every day and commits only when something changed. [checks.yml](.github/workflows/checks.yml) lints the workflows and checks that the committed SVGs and README match what the script produces. The raw numbers are in [assets/data.json](assets/data.json).
 
 <!-- built:start -->
 <sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2026-12-12.</sub>

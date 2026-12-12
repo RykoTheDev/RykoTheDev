@@ -28,21 +28,25 @@ jobs:
         with:
           node-version: 24
 
-      - name: Render from live GitHub data
+      - name: Render and commit
         env:
           # PROFILE_TOKEN is optional; a PAT there lets the calendar count private work too.
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-        run: node scripts/profile/build.mjs
-
-      - name: Commit if anything moved
         run: |
-          if [ -z "$(git status --porcelain -- README.md assets)" ]; then
-            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets
-          git commit -m "profile: refresh data"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3; do
+            # Generated files never get merged: start from the latest main and rebuild.
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            node scripts/profile/build.mjs
+            if [ -z "$(git status --porcelain -- README.md assets)" ]; then
+              echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git add README.md assets
+            git commit --quiet -m "profile: refresh data"
+            git push && exit 0
+            echo "push lost a race (attempt $attempt), retrying"
+          done
+          exit 1

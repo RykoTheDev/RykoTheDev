@@ -12,7 +12,7 @@
 Self-taught, writing code for about eight years. Mostly games, and the tools around them: project launchers, editor plugins, Steam build pipelines. I run Silver Demon Studios, take freelance work, model in Blender and design my own UI in Figma.
 
 <!-- stats:start -->
-**1,131** stars and **51** forks across **12** public repos · **2,018** contributions in the last year · **50** day longest streak
+**1,131** stars and **51** forks across **12** public repos · **2,013** contributions in the last year · **50** day longest streak
 <!-- stats:end -->
 
 ### Things I've built

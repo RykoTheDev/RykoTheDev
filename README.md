@@ -43,10 +43,10 @@ Self-taught, writing code for about eight years. Mostly games, and the tools aro
 ### Recently shipped
 
 <!-- shipped:start -->
-- [Lumi v1.7.0](https://github.com/Rykode/Lumi/releases/tag/v1.7.0), 2 days ago
-- [Golem v1.6.7](https://github.com/Rykode/Golem/releases/tag/v1.6.7), 3 days ago
-- [Lodestone v1.0.0](https://github.com/Rykode/Lodestone/releases/tag/v1.0.0), 19 days ago
-- [OnyxSteamworks v1.0.0](https://github.com/Rykode/OnyxSteamworks/releases/tag/v1.0.0), 27 days ago
+- [Lumi v1.7.0](https://github.com/Rykode/Lumi/releases/tag/v1.7.0), 3 days ago
+- [Golem v1.6.7](https://github.com/Rykode/Golem/releases/tag/v1.6.7), 4 days ago
+- [Lodestone v1.0.0](https://github.com/Rykode/Lodestone/releases/tag/v1.0.0), 20 days ago
+- [OnyxSteamworks v1.0.0](https://github.com/Rykode/OnyxSteamworks/releases/tag/v1.0.0), 28 days ago
 <!-- shipped:end -->
 
 ### Tools I reach for
@@ -58,5 +58,5 @@ Godot (GDScript, C#) · Flutter and Dart · Rust · Kotlin and Jetpack Compose �
 Nothing here is a third-party widget. A small Node script with no dependencies ([scripts/profile](scripts/profile)) asks the GitHub GraphQL API for my repos, releases and contribution calendar, draws the contribution calendar and language bar as flat SVGs (light and dark versions), and rewrites the marked sections of this file. The header is my original cover with the checklist ticking itself; clicking it opens my [portfolio](https://ryko.is-a.dev/). [profile.yml](.github/workflows/profile.yml) runs it every day and commits only when something changed. [checks.yml](.github/workflows/checks.yml) lints the workflows and checks that the committed SVGs and README match what the script produces. The raw numbers are in [assets/data.json](assets/data.json).
 
 <!-- built:start -->
-<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2026-12-15.</sub>
+<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2026-12-16.</sub>
 <!-- built:end -->

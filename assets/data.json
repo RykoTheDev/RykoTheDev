@@ -1850,6 +1850,11 @@
         "date": "2026-12-24",
         "count": 42,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "count": 0,
+        "weekday": 5
       }
     ]
   },
@@ -1861,7 +1866,7 @@
       "url": "https://github.com/RykoTheDev/RykoTheDev",
       "stars": 0,
       "forks": 1,
-      "pushedAt": "2026-12-23T10:30:21Z",
+      "pushedAt": "2026-12-24T10:43:16Z",
       "archived": false,
       "language": "JavaScript",
       "languages": [
@@ -2009,9 +2014,9 @@
       "name": "Golem",
       "description": "GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah.. ",
       "url": "https://github.com/Rykode/Golem",
-      "stars": 1016,
-      "forks": 45,
-      "pushedAt": "2026-12-24T04:20:44Z",
+      "stars": 1015,
+      "forks": 46,
+      "pushedAt": "2026-12-25T04:21:11Z",
       "archived": false,
       "language": "Dart",
       "languages": [
@@ -2136,5 +2141,5 @@
       }
     }
   ],
-  "fetchedAt": "2026-12-24T10:43:15.308Z"
+  "fetchedAt": "2026-12-25T10:51:19.818Z"
 }

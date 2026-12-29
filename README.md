@@ -12,7 +12,7 @@
 Self-taught, writing code for about eight years. Mostly games, and the tools around them: project launchers, editor plugins, Steam build pipelines. I run Silver Demon Studios, take freelance work, model in Blender and design my own UI in Figma.
 
 <!-- stats:start -->
-**1,143** stars and **53** forks across **11** public repos · **2,742** contributions in the last year · **50** day longest streak
+**1,143** stars and **53** forks across **11** public repos · **2,805** contributions in the last year · **50** day longest streak
 <!-- stats:end -->
 
 ### Things I've built
@@ -42,8 +42,8 @@ Self-taught, writing code for about eight years. Mostly games, and the tools aro
 ### Recently shipped
 
 <!-- shipped:start -->
-- [Quill-IDE v4.0](https://github.com/RykoTheDev/Quill-IDE/releases/tag/v4.0), yesterday
-- [Golem v1.6.8](https://github.com/Rykode/Golem/releases/tag/v1.6.8), 9 days ago
+- [Quill-IDE v4.0](https://github.com/RykoTheDev/Quill-IDE/releases/tag/v4.0), 2 days ago
+- [Golem v1.6.8](https://github.com/Rykode/Golem/releases/tag/v1.6.8), 10 days ago
 - [Lodestone v1.0.0](https://github.com/Rykode/Lodestone/releases/tag/v1.0.0), 1 months ago
 - [OnyxSteamworks v1.0.0](https://github.com/Rykode/OnyxSteamworks/releases/tag/v1.0.0), 1 months ago
 <!-- shipped:end -->
@@ -57,5 +57,5 @@ Godot (GDScript, C#) · Flutter and Dart · Rust · Kotlin and Jetpack Compose �
 Nothing here is a third-party widget. A small Node script with no dependencies ([scripts/profile](scripts/profile)) asks the GitHub GraphQL API for my repos, releases and contribution calendar, draws the contribution calendar and language bar as flat SVGs (light and dark versions), and rewrites the marked sections of this file. The header is my original cover with the checklist ticking itself; clicking it opens my [portfolio](https://ryko.is-a.dev/). [profile.yml](.github/workflows/profile.yml) runs it every day and commits only when something changed. [checks.yml](.github/workflows/checks.yml) lints the workflows and checks that the committed SVGs and README match what the script produces. The raw numbers are in [assets/data.json](assets/data.json).
 
 <!-- built:start -->
-<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2026-12-28.</sub>
+<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2026-12-29.</sub>
 <!-- built:end -->

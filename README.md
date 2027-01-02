@@ -12,7 +12,7 @@
 Self-taught, writing code for about eight years. Mostly games, and the tools around them: project launchers, editor plugins, Steam build pipelines. I run Silver Demon Studios, take freelance work, model in Blender and design my own UI in Figma.
 
 <!-- stats:start -->
-**1,147** stars and **53** forks across **13** public repos · **2,941** contributions in the last year · **50** day longest streak
+**1,150** stars and **53** forks across **15** public repos · **3,150** contributions in the last year · **50** day longest streak
 <!-- stats:end -->
 
 ### Things I've built
@@ -20,10 +20,10 @@ Self-taught, writing code for about eight years. Mostly games, and the tools aro
 <!-- projects:start -->
 | Project | What it is | Stack | Stars | Latest |
 |:--|:--|:--|--:|:--|
-| [**Golem**](https://github.com/Rykode/Golem) | Desktop hub for Godot projects: versions, templates and Git in one app. Formerly GodotHub. | Flutter, Dart | 1,023 | [v1.7.0](https://github.com/Rykode/Golem/releases/tag/v1.7.0) |
+| [**Golem**](https://github.com/Rykode/Golem) | Desktop hub for Godot projects: versions, templates and Git in one app. Formerly GodotHub. | Flutter, Dart | 1,025 | [v1.7.0](https://github.com/Rykode/Golem/releases/tag/v1.7.0) |
 | [**Lumi**](https://github.com/Rykode/Lumi) | A Dynamic Island for Windows, built on Win32 and DirectComposition. | Rust | - | [v1.7.0](https://github.com/Rykode/Lumi/releases/tag/v1.7.0) |
 | [**OnyxSteamworks**](https://github.com/Rykode/OnyxSteamworks) | Native GUI and CLI for shipping game builds to Steam without hand-editing VDF files. | Rust, egui | - | [v1.0.0](https://github.com/Rykode/OnyxSteamworks/releases/tag/v1.0.0) |
-| [**Quill-IDE**](https://github.com/RykoTheDev/Quill-IDE) | Script editor plugin for Godot 4.4+: top tabs, outline panel, better navigation. | GDScript | 55 | [v4.0](https://github.com/RykoTheDev/Quill-IDE/releases/tag/v4.0) |
+| [**Quill-IDE**](https://github.com/RykoTheDev/Quill-IDE) | Script editor plugin for Godot 4.4+: top tabs, outline panel, better navigation. | GDScript | 56 | [v4.0](https://github.com/RykoTheDev/Quill-IDE/releases/tag/v4.0) |
 | [**PlayerConnect**](https://github.com/RykoTheDev/PlayerConnect) | Drop-in bug and feedback reporting for Godot games. | GDScript | 61 | - |
 | [**Lodestone**](https://github.com/Rykode/Lodestone) | A private, offline place on your phone for links, pictures, files and notes. | Kotlin, Compose | - | [v1.0.0](https://github.com/Rykode/Lodestone/releases/tag/v1.0.0) |
 <!-- projects:end -->
@@ -43,10 +43,10 @@ Self-taught, writing code for about eight years. Mostly games, and the tools aro
 ### Recently shipped
 
 <!-- shipped:start -->
-- [Golem v1.7.0](https://github.com/Rykode/Golem/releases/tag/v1.7.0), today
-- [Subie v2.5.0](https://github.com/Rykode/Subie/releases/tag/v2.5.0), yesterday
-- [Quill-IDE v4.0](https://github.com/RykoTheDev/Quill-IDE/releases/tag/v4.0), 5 days ago
-- [Lumi v1.7.0](https://github.com/Rykode/Lumi/releases/tag/v1.7.0), 19 days ago
+- [puff-kotlin v0.3.0](https://github.com/Rykode/puff-kotlin/releases/tag/v0.3.0), yesterday
+- [puff-flutter v0.1.0](https://github.com/Rykode/puff-flutter/releases/tag/v0.1.0), yesterday
+- [Golem v1.7.0](https://github.com/Rykode/Golem/releases/tag/v1.7.0), yesterday
+- [Subie v2.5.0](https://github.com/Rykode/Subie/releases/tag/v2.5.0), 2 days ago
 <!-- shipped:end -->
 
 ### Tools I reach for
@@ -58,5 +58,5 @@ Godot (GDScript, C#) · Flutter and Dart · Rust · Kotlin and Jetpack Compose �
 Nothing here is a third-party widget. A small Node script with no dependencies ([scripts/profile](scripts/profile)) asks the GitHub GraphQL API for my repos, releases and contribution calendar, draws the contribution calendar and language bar as flat SVGs (light and dark versions), and rewrites the marked sections of this file. The header is my original cover with the checklist ticking itself; clicking it opens my [portfolio](https://ryko.is-a.dev/). [profile.yml](.github/workflows/profile.yml) runs it every day and commits only when something changed. [checks.yml](.github/workflows/checks.yml) lints the workflows and checks that the committed SVGs and README match what the script produces. The raw numbers are in [assets/data.json](assets/data.json).
 
 <!-- built:start -->
-<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2027-01-01.</sub>
+<sub>Numbers, charts and lists on this page are rebuilt from the GitHub API by [profile.yml](.github/workflows/profile.yml). Last data: 2027-01-02.</sub>
 <!-- built:end -->

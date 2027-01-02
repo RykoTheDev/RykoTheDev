@@ -2,9 +2,9 @@
   "login": "RykoTheDev",
   "name": "Rayyan Aziz",
   "org": "Rykode",
-  "followers": 32,
+  "followers": 33,
   "contributions": {
-    "total": 2941,
+    "total": 3150,
     "days": [
       {
         "date": "2025-12-28",
@@ -1798,7 +1798,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 7,
+        "count": 6,
         "weekday": 1
       },
       {
@@ -1853,8 +1853,13 @@
       },
       {
         "date": "2027-01-01",
-        "count": 40,
+        "count": 93,
         "weekday": 5
+      },
+      {
+        "date": "2027-01-02",
+        "count": 157,
+        "weekday": 6
       }
     ]
   },
@@ -1866,7 +1871,7 @@
       "url": "https://github.com/RykoTheDev/RykoTheDev",
       "stars": 0,
       "forks": 1,
-      "pushedAt": "2026-12-31T11:18:34Z",
+      "pushedAt": "2027-01-01T11:29:33Z",
       "archived": false,
       "language": "JavaScript",
       "languages": [
@@ -1944,7 +1949,7 @@
       "name": "Quill-IDE",
       "description": "A script editor plugin for Godot 4.4+. Adds top tabs, outline panel, better navigation, and customizable styling. Based on Script-IDE by Marius Hanl.",
       "url": "https://github.com/RykoTheDev/Quill-IDE",
-      "stars": 55,
+      "stars": 56,
       "forks": 2,
       "pushedAt": "2026-12-29T13:47:49Z",
       "archived": false,
@@ -2014,15 +2019,15 @@
       "name": "Golem",
       "description": "GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah.. ",
       "url": "https://github.com/Rykode/Golem",
-      "stars": 1023,
+      "stars": 1025,
       "forks": 46,
-      "pushedAt": "2027-01-01T09:44:52Z",
+      "pushedAt": "2027-01-02T04:19:48Z",
       "archived": false,
       "language": "Dart",
       "languages": [
         {
           "name": "Dart",
-          "size": 5870598
+          "size": 5726565
         },
         {
           "name": "Rust",
@@ -2082,7 +2087,7 @@
       "url": "https://github.com/Rykode/.github",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-11-15T16:58:21Z",
+      "pushedAt": "2027-01-01T22:30:27Z",
       "archived": false,
       "language": null,
       "languages": [],
@@ -2125,13 +2130,13 @@
       "url": "https://github.com/Rykode/Lodestone",
       "stars": 2,
       "forks": 0,
-      "pushedAt": "2026-11-26T01:44:17Z",
+      "pushedAt": "2027-01-02T00:05:03Z",
       "archived": false,
       "language": "Kotlin",
       "languages": [
         {
           "name": "Kotlin",
-          "size": 320652
+          "size": 332259
         }
       ],
       "release": {
@@ -2177,17 +2182,17 @@
       "url": "https://github.com/Rykode/Subie",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-12-31T18:48:51Z",
+      "pushedAt": "2027-01-01T20:08:51Z",
       "archived": false,
       "language": "Dart",
       "languages": [
         {
           "name": "Dart",
-          "size": 545278
+          "size": 681184
         },
         {
           "name": "Kotlin",
-          "size": 23391
+          "size": 31015
         },
         {
           "name": "C++",
@@ -2211,7 +2216,79 @@
         "date": "2026-12-31T18:59:36Z",
         "url": "https://github.com/Rykode/Subie/releases/tag/v2.5.0"
       }
+    },
+    {
+      "repo": "Rykode/puff-flutter",
+      "name": "puff-flutter",
+      "description": "An animation system for Flutter apps (GOLEM and my other Apps use this)",
+      "url": "https://github.com/Rykode/puff-flutter",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2027-01-02T00:02:24Z",
+      "archived": false,
+      "language": "Dart",
+      "languages": [
+        {
+          "name": "Dart",
+          "size": 288432
+        },
+        {
+          "name": "C++",
+          "size": 24548
+        },
+        {
+          "name": "CMake",
+          "size": 19739
+        },
+        {
+          "name": "HTML",
+          "size": 2114
+        },
+        {
+          "name": "Swift",
+          "size": 2044
+        },
+        {
+          "name": "C",
+          "size": 1488
+        },
+        {
+          "name": "Kotlin",
+          "size": 125
+        },
+        {
+          "name": "Objective-C",
+          "size": 38
+        }
+      ],
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2027-01-01T19:47:34Z",
+        "url": "https://github.com/Rykode/puff-flutter/releases/tag/v0.1.0"
+      }
+    },
+    {
+      "repo": "Rykode/puff-kotlin",
+      "name": "puff-kotlin",
+      "description": "An animation system for Jetpack Compose apps",
+      "url": "https://github.com/Rykode/puff-kotlin",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2027-01-02T00:02:01Z",
+      "archived": false,
+      "language": "Kotlin",
+      "languages": [
+        {
+          "name": "Kotlin",
+          "size": 91057
+        }
+      ],
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2027-01-01T23:36:23Z",
+        "url": "https://github.com/Rykode/puff-kotlin/releases/tag/v0.3.0"
+      }
     }
   ],
-  "fetchedAt": "2027-01-01T11:29:32.176Z"
+  "fetchedAt": "2027-01-02T10:37:59.614Z"
 }
